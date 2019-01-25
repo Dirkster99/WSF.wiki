@@ -1,2 +1,2 @@
 # Research
-- [MapParseNames2KnownFolderIds]
+- [Map ParseNames to KnownFolderId](MapParseNames2KnownFolderId)
