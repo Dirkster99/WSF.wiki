@@ -1,0 +1,2 @@
+# Research
+- [MapParseNames2KnownFolderIds]
