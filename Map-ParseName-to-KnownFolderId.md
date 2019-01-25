@@ -13,7 +13,7 @@ if (iFolder.GetDisplayNameOf(apidl, SHGDNF.SHGDN_FORPARSING, ptrStr) == HRESULT.
 }
 ```
 
-that refers to a SpecialId other than a KnownFolderId or CLSID. Here is a static list of mappings for these Ids:
+which can refer to a SpecialId other than a KnownFolderId or CLSID. Here is a static list of mappings for these Ids:
 
 Source: http://andif888.blogspot.com/2015/05/known-folder-ids-in-windows-10-path-and.html
 Known Folder IDs in Windows 10 - Path and Parsing Name
